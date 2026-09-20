@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3acd3f11da8fa6ce5bd8763b",
+  "owner": "kqqdgcnucp",
+  "repo": "page-646985e0e8ad7850bb3d81c9",
+  "title": "NaiKo",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "646985e0e8ad7850bb3d81c9",
+      "a": "NaiKo",
+      "b": "2027官方最新地址导航",
+      "entity": "NaiKo",
+      "brand": "NaiKo",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a8884f3cc363cdf5c7d67baa28f25e1d011ae458e83bda631e8b9c665206405a",
+      "content": {
+        "primary_entity": "NaiKo",
+        "keyword1": "NaiKo",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，NaiKo 提供面向海外网络的加速订阅，按基础版、旗舰版、团队版划分流量、设备数与线路层级，适合个人、家庭与小型团队按需选择。客户端覆盖 Windows、macOS、iOS、Android 与路由器，订阅配置集中在账户后台，节点池随套餐档位变化，旗舰版加入 IPLC 专线与流媒体解锁优化。",
+          "AI_HERO_SUBTITLE": "NaiKo 跨区加速订阅",
+          "AI_HERO_INTRO": "NaiKo 提供海外网络加速订阅，把国际线路、流媒体解锁与游戏加速整合在同一账户下。套餐按流量、在线设备数和节点层级区分，从基础版到团队版逐档提升，用户可依日常用量与设备数量挑选合适档位。",
+          "AI_VISUAL_TITLE": "NaiKo 加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队",
+          "AI_HIGHLIGHT_2": "设备数随档位提升",
+          "AI_HIGHLIGHT_3": "旗舰含 IPLC 专线优化",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量规模与线路需求出发挑选档位。",
+          "AI_FEATURE_TITLE_1": "先看设备数量",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，同时在线数量决定档位下限。",
+          "AI_FEATURE_TITLE_2": "再看月流量",
+          "AI_FEATURE_TEXT_2": "100GB、300GB 与 1000GB 三档月流量，流媒体与游戏用量大时优先选高流量套餐。",
+          "AI_FEATURE_TITLE_3": "按年付更省",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，适合长期稳定使用的用户。",
+          "AI_CLIENTS_TITLE": "客户端设备选择",
+          "AI_CLIENTS_INTRO": "按设备系统挑选对应客户端，再导入订阅信息。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月适合轻量单人或双设备；旗舰版 ¥35/月覆盖多数流媒体与游戏场景；团队版 ¥85/月面向多设备与高带宽需求。三档均可按年付。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_GUIDE_INTRO": "选定套餐后，按设备下载客户端并导入订阅即可开始使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "依设备数量与月流量需求，在基础版、旗舰版、团队版中确定一档，并选择月付或年付。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用系统与版本，从客户端列表中选择对应平台安装包，注意路由器等设备需另行适配。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "按所选客户端的配置文档，将账户中的订阅信息填入，保存后即可连接节点使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "找到合适的 NaiKo 档位",
+          "AI_CLOSING_TEXT": "比较流量与设备数量后，选定套餐并按客户端文档完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "NaiKo 支持几台设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。如果需要更多设备，可以升级到更高档位。",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_2": "月付按月计费灵活，年付一次性支付全年费用，基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用年付更省。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_3": "IPLC 专线对延迟和稳定性有优化，适合需要稳定连接的游戏加速、流媒体播放以及多设备同时使用的情况。",
+          "AI_FAQ_QUESTION_4": "订阅链接如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "在客户端中选择订阅或配置导入，粘贴订阅地址后更新节点即可。具体入口位置请参考所用客户端的说明文档。",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_5": "套餐内流量按月刷新，当月用完后可以等待下月重置，也可以升级到更高流量档位，旗舰版 300GB、团队版 1000GB。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "25ag71.cn",
+    "host": "25ag71.cn"
+  },
+  "file_hashes": {
+    "index.html": "d12d7728af8ae0262d2f036cfad0c5dd7304fbcaf041c271b436c6f0fadb5ac4",
+    "sitemap.xml": "6f21abf7202f0682888b7e47701e99664787cc5eb11b801d3285208236f872bb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "60bf5464ba279d8276fc2bd50b123c6ad031b3a97aa87a1ab04292e49659b6c7",
+    "robots.txt": "ba371638be7c8ca752b67a0b5e7cdb7415457745824871601bd569ce4b11ba24",
+    "af71d7548bd4879d0c284d976b292e75.txt": "e358d2539b707da89af821a8889718b0efbf8a4d219000150fb270f461180b40"
+  },
+  "revision": "3e65713407a1e6196fb6e4fbbc0fc0985e8bcf5eeba1537e06008d789ad26668"
+}
